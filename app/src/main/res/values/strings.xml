@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ADI TV Remote</string>
+    <string name="qs_tile_label">ADI TV</string>
+</resources>
